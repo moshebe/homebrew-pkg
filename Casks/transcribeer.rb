@@ -1,6 +1,6 @@
 cask "transcribeer" do
-  version "0.6.0"
-  sha256 "b869f6a86f52e9083d289230ab74635d7c92bd9264696ff710ae0cd09e3d41de"
+  version "0.7.0"
+  sha256 "7aabba27b4b0967f5d2a14e8c1b4fe11f0a1eb75bbe88a2ac3eed80fae58869f"
 
   url "https://github.com/moshebe/transcribeer/releases/download/v#{version}/Transcribeer-#{version}.dmg"
   name "Transcribeer"
